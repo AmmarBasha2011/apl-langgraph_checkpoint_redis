@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة langgraph_checkpoint_redis لـ APL.
 
-مكتبة langgraph للغة APL.
+مكتبة langgraph_checkpoint_redis — مكتبة langgraph للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية langgraph، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -337,51 +337,6 @@ LANGGRAPH_CHECKPOINT_REDIS_FUNCS = {
     "لانجراف_ماناجيد_هل_آخر_ستيب_ريمينينج_ستيبس_ماناجير_جلب": "langgraph.managed.is_last_step.RemainingStepsManager.get",
     "لانجراف_ماناجيد_هل_آخر_ستيب_هل_آخر_ستيب_ماناجير": "langgraph.managed.is_last_step.IsLastStepManager",
     "لانجراف_ماناجيد_هل_آخر_ستيب_هل_آخر_ستيب_ماناجير_جلب": "langgraph.managed.is_last_step.IsLastStepManager.get",
-    "لانجراف_ميدليوار_ريديس_أساس_أساس_ريديس_ميدليوار": "langgraph.middleware.redis.base.BaseRedisMiddleware",
-    "لانجراف_ميدليوار_ريديس_أساس_أساس_ريديس_ميدليوار_أغلق": "langgraph.middleware.redis.base.BaseRedisMiddleware.close",
-    "لانجراف_ميدليوار_ريديس_أنواع_تول_ذاكرة_مؤقتة_إعداد": "langgraph.middleware.redis.types.ToolCacheConfig",
-    "لانجراف_ميدليوار_ريديس_أنواع_سيمانتيك_ذاكرة_مؤقتة_إعداد": "langgraph.middleware.redis.types.SemanticCacheConfig",
-    "لانجراف_ميدليوار_ريديس_أنواع_سيمانتيك_راوتير_إعداد": "langgraph.middleware.redis.types.SemanticRouterConfig",
-    "لانجراف_ميدليوار_ريديس_أنواع_كونفيرساتيون_ميموري_إعداد": "langgraph.middleware.redis.types.ConversationMemoryConfig",
-    "لانجراف_ميدليوار_ريديس_أنواع_ميدليوار_إعداد": "langgraph.middleware.redis.types.MiddlewareConfig",
-    "لانجراف_ميدليوار_ريديس_تول_ذاكرة_مؤقتة_تول_نتيجة_ذاكرة_مؤقتة_ميدليوار": "langgraph.middleware.redis.tool_cache.ToolResultCacheMiddleware",
-    "لانجراف_ميدليوار_ريديس_تول_ذاكرة_مؤقتة_تول_نتيجة_ذاكرة_مؤقتة_ميدليوار_اوراب_تول_استدعاء": "langgraph.middleware.redis.tool_cache.ToolResultCacheMiddleware.awrap_tool_call",
-    "لانجراف_ميدليوار_ريديس_تول_ذاكرة_مؤقتة_تول_نتيجة_ذاكرة_مؤقتة_ميدليوار_اوراب_موديل_استدعاء": "langgraph.middleware.redis.tool_cache.ToolResultCacheMiddleware.awrap_model_call",
-    "لانجراف_ميدليوار_ريديس_سيمانتيك_ذاكرة_مؤقتة_سيمانتيك_ذاكرة_مؤقتة_ميدليوار": "langgraph.middleware.redis.semantic_cache.SemanticCacheMiddleware",
-    "لانجراف_ميدليوار_ريديس_سيمانتيك_ذاكرة_مؤقتة_سيمانتيك_ذاكرة_مؤقتة_ميدليوار_اوراب_موديل_استدعاء": "langgraph.middleware.redis.semantic_cache.SemanticCacheMiddleware.awrap_model_call",
-    "لانجراف_ميدليوار_ريديس_سيمانتيك_راوتير_سيمانتيك_راوتير_ميدليوار": "langgraph.middleware.redis.semantic_router.SemanticRouterMiddleware",
-    "لانجراف_ميدليوار_ريديس_سيمانتيك_راوتير_سيمانتيك_راوتير_ميدليوار_اوراب_تول_استدعاء": "langgraph.middleware.redis.semantic_router.SemanticRouterMiddleware.awrap_tool_call",
-    "لانجراف_ميدليوار_ريديس_سيمانتيك_راوتير_سيمانتيك_راوتير_ميدليوار_اوراب_موديل_استدعاء": "langgraph.middleware.redis.semantic_router.SemanticRouterMiddleware.awrap_model_call",
-    "لانجراف_ميدليوار_ريديس_سيمانتيك_راوتير_سيمانتيك_راوتير_ميدليوار_ريجيستير_راوت_هاندلير": "langgraph.middleware.redis.semantic_router.SemanticRouterMiddleware.register_route_handler",
-    "لانجراف_ميدليوار_ريديس_فيكتوريزير_إنشاء_فيكتوريزير_فروم_لانجتشين": "langgraph.middleware.redis.vectorizer.create_vectorizer_from_langchain",
-    "لانجراف_ميدليوار_ريديس_فيكتوريزير_إنشاء_لانجتشين_فيكتوريزير": "langgraph.middleware.redis.vectorizer.create_langchain_vectorizer",
-    "لانجراف_ميدليوار_ريديس_فيكتوريزير_اسينك_يمبيدينج_فيكتوريزير": "langgraph.middleware.redis.vectorizer.AsyncEmbeddingVectorizer",
-    "لانجراف_ميدليوار_ريديس_فيكتوريزير_اسينك_يمبيدينج_فيكتوريزير_ايمبيد": "langgraph.middleware.redis.vectorizer.AsyncEmbeddingVectorizer.aembed",
-    "لانجراف_ميدليوار_ريديس_فيكتوريزير_اسينك_يمبيدينج_فيكتوريزير_ايمبيد_كويري": "langgraph.middleware.redis.vectorizer.AsyncEmbeddingVectorizer.aembed_query",
-    "لانجراف_ميدليوار_ريديس_فيكتوريزير_اسينك_يمبيدينج_فيكتوريزير_يمبيد": "langgraph.middleware.redis.vectorizer.AsyncEmbeddingVectorizer.embed",
-    "لانجراف_ميدليوار_ريديس_فيكتوريزير_اسينك_يمبيدينج_فيكتوريزير_يمبيد_كويري": "langgraph.middleware.redis.vectorizer.AsyncEmbeddingVectorizer.embed_query",
-    "لانجراف_ميدليوار_ريديس_فيكتوريزير_لانج_سلسلة_فيكتوريزير": "langgraph.middleware.redis.vectorizer.LangChainVectorizer",
-    "لانجراف_ميدليوار_ريديس_فيكتوريزير_لانج_سلسلة_فيكتوريزير_ايمبيد": "langgraph.middleware.redis.vectorizer.LangChainVectorizer.aembed",
-    "لانجراف_ميدليوار_ريديس_فيكتوريزير_لانج_سلسلة_فيكتوريزير_ايمبيد_كثير": "langgraph.middleware.redis.vectorizer.LangChainVectorizer.aembed_many",
-    "لانجراف_ميدليوار_ريديس_فيكتوريزير_لانج_سلسلة_فيكتوريزير_موديل_بوست_ينيت": "langgraph.middleware.redis.vectorizer.LangChainVectorizer.model_post_init",
-    "لانجراف_ميدليوار_ريديس_فيكتوريزير_لانج_سلسلة_فيكتوريزير_يمبيد": "langgraph.middleware.redis.vectorizer.LangChainVectorizer.embed",
-    "لانجراف_ميدليوار_ريديس_فيكتوريزير_لانج_سلسلة_فيكتوريزير_يمبيد_كثير": "langgraph.middleware.redis.vectorizer.LangChainVectorizer.embed_many",
-    "لانجراف_ميدليوار_ريديس_كومبوسيتيون_إنشاء_كاتشينج_ستاك": "langgraph.middleware.redis.composition.create_caching_stack",
-    "لانجراف_ميدليوار_ريديس_كومبوسيتيون_فروم_كونفيجس": "langgraph.middleware.redis.composition.from_configs",
-    "لانجراف_ميدليوار_ريديس_كومبوسيتيون_ميدليوار_ستاك": "langgraph.middleware.redis.composition.MiddlewareStack",
-    "لانجراف_ميدليوار_ريديس_كومبوسيتيون_ميدليوار_ستاك_اكلوس": "langgraph.middleware.redis.composition.MiddlewareStack.aclose",
-    "لانجراف_ميدليوار_ريديس_كومبوسيتيون_ميدليوار_ستاك_اوراب_تول_استدعاء": "langgraph.middleware.redis.composition.MiddlewareStack.awrap_tool_call",
-    "لانجراف_ميدليوار_ريديس_كومبوسيتيون_ميدليوار_ستاك_اوراب_موديل_استدعاء": "langgraph.middleware.redis.composition.MiddlewareStack.awrap_model_call",
-    "لانجراف_ميدليوار_ريديس_كومبوسيتيون_ينتيجراتيد_ريديس_ميدليوار": "langgraph.middleware.redis.composition.IntegratedRedisMiddleware",
-    "لانجراف_ميدليوار_ريديس_كومبوسيتيون_ينتيجراتيد_ريديس_ميدليوار_فروم_سافير": "langgraph.middleware.redis.composition.IntegratedRedisMiddleware.from_saver",
-    "لانجراف_ميدليوار_ريديس_كومبوسيتيون_ينتيجراتيد_ريديس_ميدليوار_فروم_ستور": "langgraph.middleware.redis.composition.IntegratedRedisMiddleware.from_store",
-    "لانجراف_ميدليوار_ريديس_كونفيرساتيون_ميموري_كونفيرساتيون_ميموري_ميدليوار": "langgraph.middleware.redis.conversation_memory.ConversationMemoryMiddleware",
-    "لانجراف_ميدليوار_ريديس_كونفيرساتيون_ميموري_كونفيرساتيون_ميموري_ميدليوار_اوراب_تول_استدعاء": "langgraph.middleware.redis.conversation_memory.ConversationMemoryMiddleware.awrap_tool_call",
-    "لانجراف_ميدليوار_ريديس_كونفيرساتيون_ميموري_كونفيرساتيون_ميموري_ميدليوار_اوراب_موديل_استدعاء": "langgraph.middleware.redis.conversation_memory.ConversationMemoryMiddleware.awrap_model_call",
-    "لانجراف_ميدليوار_ريديس_يو_اسينك_ريديس_ميدليوار": "langgraph.middleware.redis.aio.AsyncRedisMiddleware",
-    "لانجراف_ميدليوار_ريديس_يو_اسينك_ريديس_ميدليوار_اكلوس": "langgraph.middleware.redis.aio.AsyncRedisMiddleware.aclose",
-    "لانجراف_ميدليوار_ريديس_يو_اسينك_ريديس_ميدليوار_اوراب_تول_استدعاء": "langgraph.middleware.redis.aio.AsyncRedisMiddleware.awrap_tool_call",
-    "لانجراف_ميدليوار_ريديس_يو_اسينك_ريديس_ميدليوار_اوراب_موديل_استدعاء": "langgraph.middleware.redis.aio.AsyncRedisMiddleware.awrap_model_call",
     "لانجراف_وارنينجس_لانج_جراف_ديبريكاتيد_سينك_V_05": "langgraph.warnings.LangGraphDeprecatedSinceV05",
     "لانجراف_وارنينجس_لانج_جراف_ديبريكاتيد_سينك_V_10": "langgraph.warnings.LangGraphDeprecatedSinceV10",
     "لانجراف_وارنينجس_لانج_جراف_ديبريكاتيد_سينك_V_11": "langgraph.warnings.LangGraphDeprecatedSinceV11",
@@ -496,12 +451,12 @@ LANGGRAPH_CHECKPOINT_REDIS_CONSTS = {
     "لانجراف_كونستانتس_إعداد_KEY_تشيكبوينتير": "langgraph.constants.CONFIG_KEY_CHECKPOINTER",
 }
 
-IMPORT_MODULES = ['langgraph', 'langgraph.callbacks', 'langgraph.channels.any_value', 'langgraph.channels.base', 'langgraph.channels.binop', 'langgraph.channels.delta', 'langgraph.channels.ephemeral_value', 'langgraph.channels.last_value', 'langgraph.channels.named_barrier_value', 'langgraph.channels.topic', 'langgraph.channels.untracked_value', 'langgraph.config', 'langgraph.constants', 'langgraph.errors', 'langgraph.func', 'langgraph.graph', 'langgraph.graph.message', 'langgraph.graph.state', 'langgraph.graph.ui', 'langgraph.managed.base', 'langgraph.managed.is_last_step', 'langgraph.middleware.redis.aio', 'langgraph.middleware.redis.base', 'langgraph.middleware.redis.composition', 'langgraph.middleware.redis.conversation_memory', 'langgraph.middleware.redis.semantic_cache', 'langgraph.middleware.redis.semantic_router', 'langgraph.middleware.redis.tool_cache', 'langgraph.middleware.redis.types', 'langgraph.middleware.redis.vectorizer', 'langgraph.prebuilt.chat_agent_executor', 'langgraph.prebuilt.interrupt', 'langgraph.prebuilt.tool_node', 'langgraph.prebuilt.tool_validator', 'langgraph.pregel.debug', 'langgraph.pregel.main', 'langgraph.pregel.protocol', 'langgraph.pregel.remote', 'langgraph.runtime', 'langgraph.stream.run_stream', 'langgraph.stream.stream_channel', 'langgraph.stream.transformers', 'langgraph.types', 'langgraph.warnings']
+IMPORT_MODULES = ['langgraph', 'langgraph.callbacks', 'langgraph.channels.any_value', 'langgraph.channels.base', 'langgraph.channels.binop', 'langgraph.channels.delta', 'langgraph.channels.ephemeral_value', 'langgraph.channels.last_value', 'langgraph.channels.named_barrier_value', 'langgraph.channels.topic', 'langgraph.channels.untracked_value', 'langgraph.config', 'langgraph.constants', 'langgraph.errors', 'langgraph.func', 'langgraph.graph', 'langgraph.graph.message', 'langgraph.graph.state', 'langgraph.graph.ui', 'langgraph.managed.base', 'langgraph.managed.is_last_step', 'langgraph.prebuilt.chat_agent_executor', 'langgraph.prebuilt.interrupt', 'langgraph.prebuilt.tool_node', 'langgraph.prebuilt.tool_validator', 'langgraph.pregel.debug', 'langgraph.pregel.main', 'langgraph.pregel.protocol', 'langgraph.pregel.remote', 'langgraph.runtime', 'langgraph.stream.run_stream', 'langgraph.stream.stream_channel', 'langgraph.stream.transformers', 'langgraph.types', 'langgraph.warnings']
 IMPORT_CHECK = r"(?<![\w.])(?:langgraph)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 LANGGRAPH_CHECKPOINT_REDIS_HELP = [
-    "# langgraph_checkpoint_redis - مكتبة langgraph للغة APL",
+    "# langgraph_checkpoint_redis - مكتبة langgraph_checkpoint_redis — مكتبة langgraph للغة APL للغة APL",
 ]
 
 _LANGGRAPH_CHECKPOINT_REDIS_TOKEN = re.compile(
